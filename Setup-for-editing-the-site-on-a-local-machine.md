@@ -1,3 +1,4 @@
+Editing the site on a local machine also requires installing Git and cloning this repo. 
 As noted in the readme, you need to install Jekyll to be able to edit the website on a local machine. 
 
 Here is a detailed walkthrough of the instructions here: https://jekyllrb.com/docs/installation/
@@ -18,6 +19,6 @@ In the Command Prompt with Ruby, run this:
 
 ## Install GCC: 
  
-
+this is next... 
 
 
