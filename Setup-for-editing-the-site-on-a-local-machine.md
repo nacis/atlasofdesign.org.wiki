@@ -36,14 +36,20 @@ You can run this to confirm that it is installed:
 `bundler -v` 
 
 ## More setup steps? 
-I think I still need to install GCC and Make? The Jekyll site says I need them. 
+I think I still need to install GCC and Make? The Jekyll site says I need them. However, I went ahead without them, and things seem to be working. 
+
 
 ## Clone the repo from Github 
 
 Using your favorite method of working with github repos, clone the repo onto your machine. I (Caroline) use the Windows desktop client to manage the github repo. 
 
 ## Run the webpage using Jekyll 
- 
+First, change directory to the folder where you have the github repo. For me, that looks like this: 
+`cd C:\Users\Caroline\Documents\GitHub\atlasofdesign.org` 
+
+Then run this: `jekyll serve --watch`
+
+It reports "Server address: http://127.0.0.1:4000" -- visit this in a browser (localhost:4000 also works) to see the generated webpage. 
 
 
 
