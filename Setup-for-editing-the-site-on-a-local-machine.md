@@ -13,12 +13,38 @@ Now I am able to search for Ruby in the start menu and "Start Command Prompt wit
 ## Install Gems
 In the Command Prompt with Ruby, run this: 
 
-`$ gem update --system   `    
+`gem update --system`    
 
 (may need to be administrator or root)
 
-## Install GCC: 
+## Install Jekyll 
+In the Command Prompt with Ruby, run this: 
+
+`gem install jekyll` 
+
+Then run this to confirm that it installed: 
+
+`jekyll -v`
+
+The v flag is for 'version'  -- the prompt should report the version number. 
+
+## Install Bundler 
+In the Command Prompt with Ruby, run this: 
+`gem install bundler` 
+
+You can run this to confirm that it is installed: 
+`bundler -v` 
+
+## More setup steps? 
+I think I still need to install GCC and Make? The Jekyll site says I need them. 
+
+## Clone the repo from Github 
+
+Using your favorite method of working with github repos, clone the repo onto your machine. I (Caroline) use the Windows desktop client to manage the github repo. 
+
+## Run the webpage using Jekyll 
  
-this is next... 
+
+
 
 
