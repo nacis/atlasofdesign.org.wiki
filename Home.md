@@ -1,7 +1,7 @@
 This is documentation for how to maintain the website! 
 
 Topics: 
-* [Set up for editing the website locally](https://github.com/nacis/atlasofdesign.org/wiki/Setup-for-editing-the-site-on-a-local-machine) 
+* [Set up for editing the website locally](https://github.com/nacis/atlasofdesign.org/wiki/Setup-for-editing-the-site-on-a-local-machine) (first-time setup)
 * Jekyll and the structure of the site files
 * Making edits from github.com -- use for quick, small edits that are immediately "live" (i.e., visible publicly at atlasofdesign.org) and cannot be previewed 
 * Making edits in a branch (use for edits that you would like to preview before making "live")
