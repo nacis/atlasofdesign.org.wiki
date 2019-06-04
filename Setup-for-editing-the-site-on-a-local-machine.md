@@ -1,7 +1,11 @@
-Editing the site on a local machine also requires installing Git and cloning this repo. 
-As noted in the readme, you need to install Jekyll to be able to edit the website on a local machine. 
+First-time setup for editing the Atlas of Design website: 
+* Have Jekyll installed 
+* Have git installed 
+* clone this repository 
 
-Here is a detailed walkthrough of the instructions here: https://jekyllrb.com/docs/installation/
+Here is a walkthrough of the Jekyll instructions: https://jekyllrb.com/docs/installation/
+
+I am trying to detail all of the necessary steps here. 
 
 ## Install Ruby 
 Follow the Ruby link on the Jekyll Installation page. For windows, you will be directed to Ruby Installer. 
