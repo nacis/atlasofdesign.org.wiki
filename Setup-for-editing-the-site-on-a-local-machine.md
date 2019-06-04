@@ -44,7 +44,7 @@ I think I still need to install GCC and Make? The Jekyll site says I need them. 
 Using your favorite method of working with github repos, clone the repo onto your machine. I (Caroline) use the Windows desktop client to manage the github repo. 
 
 ## Run the webpage using Jekyll 
-First, change directory to the folder where you have the github repo. For me, that looks like this: 
+Using the Command Prompt with Ruby, first change directory to the folder of the github repo. For me, that looks like this: 
 `cd C:\Users\Caroline\Documents\GitHub\atlasofdesign.org` 
 
 Then run this: `jekyll serve --watch`
