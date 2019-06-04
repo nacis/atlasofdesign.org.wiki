@@ -1,15 +1,16 @@
 First-time setup for editing the Atlas of Design website: 
 * Have Jekyll installed 
 * Have git installed 
-* clone this repository 
-
-Here is a walkthrough of the Jekyll instructions: https://jekyllrb.com/docs/installation/
+* Clone this repository 
+* Get jekyll to serve your local copy of the website
+* At the end of this process, you should be able to view your local copy of the website in a browser.  
 
 I am trying to detail all of the necessary steps here. 
 
 ## Install Ruby 
-Follow the Ruby link on the Jekyll Installation page. For windows, you will be directed to Ruby Installer. 
-Download the recommended version and run the installer. 
+Follow the Ruby link on the Jekyll Installation page. Here is a walkthrough of the Jekyll instructions: https://jekyllrb.com/docs/installation/
+
+For windows, you will be directed to Ruby Installer. Download the recommended version and run the installer. 
 I was unsure of settings, so I chose to just "press enter" as the installer prompted. 
 
 Now I am able to search for Ruby in the start menu and "Start Command Prompt with Ruby" comes up. I think this means I have successfully installed Ruby. 
@@ -45,7 +46,7 @@ I think I still need to install GCC and Make? The Jekyll site says I need them. 
 
 ## Clone the repo from Github 
 
-Using your favorite method of working with github repos, clone the repo onto your machine. I (Caroline) use the Windows desktop client to manage the github repo. 
+Using your favorite method of working with github repos, clone the repo onto your machine. I (Caroline) use the Windows desktop client to manage the github repo. Note the location of the repo folder on your machine. 
 
 ## Run the webpage using Jekyll 
 Using the Command Prompt with Ruby, first change directory to the folder of the github repo. For me, that looks like this: 
