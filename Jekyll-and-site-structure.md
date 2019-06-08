@@ -27,7 +27,7 @@ header_img: /img/vol3_2226_clip.jpg
 
 Below that, the page content is in markdown. Remember that you can add plain html within the markdown if you don't know how to encode something in markdown. 
 
-## Different layouts:  
+## Layouts  
 Here are the various layouts: 
 
 **Home:** only used for the home page  
