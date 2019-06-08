@@ -30,17 +30,17 @@ Below that, the page content is in markdown. Remember that you can add plain htm
 ## Different layouts:  
 Here are the various layouts: 
 
-Home: only used for the home page  
-Page: used for what I call "basic pages" such as /order and /contact  
+**Home:** only used for the home page  
+**Page:** used for what I call "basic pages" such as /order and /contact  
 
-Blog: used for viewing the /blog page, which is a list of posts.  
-Post: used for viewing an individual blog post.  
+**Blog:** used for viewing the /blog page, which is a list of posts.  
+**Post:** used for viewing an individual blog post.  
 
-Redirect: used to redirect from one url to another -- for instance, /reprint simply redirects to /reprint  
-Volume:   
+**Redirect:** used to redirect from one url to another -- for instance, /reprint simply redirects to /reprint  
+**Volume:**   
 
-Translation:  
-Default: ?  
+**Translation:**  
+**Default:** ?  
 
 ## Includes 
 Includes are elements that we might include on any or all of the different pages, such as the header, footer, navigation, email list signup, and sidebar. They are described in the .html files within the '_includes' folder. 
