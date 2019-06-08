@@ -46,7 +46,7 @@ Here are the various layouts:
 Includes are elements that we might include on any or all of the different pages, such as the header, footer, navigation, email list signup, and sidebar. They are described in the .html files within the '_includes' folder. 
 
 ## Blog posts 
-Each blog post is created from a markdown file within the '_posts' folder. 
+Each blog post is created from a markdown file within the '_posts' folder. See [create a blog post](https://github.com/nacis/atlasofdesign.org/wiki/Create-a-blog-post)
 
 ## Home page 
 The home page content is in atlasofdesign.org/index.md and its layout is in atlasofdesign.org/_layouts/home.html. Changing any of the content on the homepage would be accomplished in these two files (unless you want to change an include)
