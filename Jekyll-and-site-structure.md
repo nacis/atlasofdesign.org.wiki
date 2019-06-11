@@ -1,4 +1,4 @@
-This wiki page attempts to describe how the website files are organized and how Jekyll is used to build the final website. 
+This wiki page describes how the website files are organized and how Jekyll is used to build the final website. 
 
 Page **content** is described in [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (.md) files, and page **layouts** are constructed in html and are saved in the '_layouts' folder. 
 Jekyll reads the layouts and content, and it generates the final html files, which it saves in the '_site' folder.  
