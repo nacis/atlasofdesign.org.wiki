@@ -1,4 +1,4 @@
-This is documentation for how to maintain the website! 
+This is documentation for how to maintain the atlasofdesign.org website. 
 
 Topics: 
 * [Set up for editing the website locally](https://github.com/nacis/atlasofdesign.org/wiki/Setup-for-editing-the-site-on-a-local-machine) (first-time setup)
