@@ -1,4 +1,5 @@
 First-time setup for editing the Atlas of Design website: 
+* Install [Github for Desktop](https://desktop.github.com/) or be familiar with github command line 
 * Install Ruby
 * Install GeMS
 * Install Jekyll 
