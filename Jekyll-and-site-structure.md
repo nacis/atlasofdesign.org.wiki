@@ -46,7 +46,7 @@ Here are the various layouts:
 **Blog:** used for viewing the /blog page, which is a list of posts.  
 **Post:** used for viewing an individual blog post.  
 
-**Redirect:** used to redirect from one url to another -- for instance, /reprint simply redirects to /reprint  
+**Redirect:** used to redirect from one url to another -- for instance, `/reprint` simply redirects to `/reprints`  
 **Volume:**   
 
 **Translation:**  
