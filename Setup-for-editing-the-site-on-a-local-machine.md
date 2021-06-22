@@ -1,11 +1,10 @@
 First-time setup for editing the Atlas of Design website: 
 
 Outline (details below): 
-* Install Github 
+* Install Github or use Git
 * Install Ruby
-* Install GeMS
+* Install Gems
 * Install Jekyll 
-* Have git installed 
 * Clone this repository 
 * Get jekyll to serve your local copy of the website
 * At the end of this process, you should be able to view your local copy of the website in a browser.  
